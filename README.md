@@ -4,13 +4,13 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=FF69B4&center=true&vCenter=true&width=600&lines=Data+Labeler+%F0%9F%93%8A;Future+Data+Engineer+%F0%9F%9A%80;Python+%7C+SQL+%7C+Azure;AI+and+Data+Enthusiast+%F0%9F%92%96" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=FF69B4&center=true&vCenter=true&width=700&lines=Data+Labeler+%F0%9F%93%8A;Future+Data+Engineer+%F0%9F%9A%80;Python+%7C+SQL+%7C+Azure;AI+and+Data+Enthusiast+%F0%9F%92%96" />
 
 </div>
 
 ---
 
-## 💖 Sobre mim
+# 💖 Sobre mim
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
@@ -20,7 +20,7 @@
 
 🤖 Apaixonada por IA, automação e dados
 
-🌱 Estudando:
+🌱 Atualmente estudando:
 
 - Python
 - SQL
@@ -29,105 +29,99 @@
 - Databricks
 - Engenharia de Dados
 - CrewAI
+- Machine Learning
 
 ---
 
-## 🛠️ Tecnologias
+# 🛠️ Tecnologias
 
-### Linguagens
+## Linguagens
 
-![Python](https://img.shields.io/badge/Python-ff69b4?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-FF69B4?style=for-the-badge&logo=python&logoColor=white)
 
-![SQL](https://img.shields.io/badge/SQL-ff69b4?style=for-the-badge&logo=postgresql&logoColor=white)
-
----
-
-### Dados
-
-![Pandas](https://img.shields.io/badge/Pandas-ff69b4?style=for-the-badge&logo=pandas&logoColor=white)
-
-![Excel](https://img.shields.io/badge/Excel-ff69b4?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-
-![Azure](https://img.shields.io/badge/Azure-ff69b4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-FF69B4?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
 
-### Ferramentas
+## Dados & IA
 
-![Git](https://img.shields.io/badge/Git-ff69b4?style=for-the-badge&logo=git&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-FF69B4?style=for-the-badge&logo=pandas&logoColor=white)
 
-![GitHub](https://img.shields.io/badge/GitHub-ff69b4?style=for-the-badge&logo=github&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-FF69B4?style=for-the-badge&logo=numpy&logoColor=white)
 
-![VSCode](https://img.shields.io/badge/VSCode-ff69b4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=radical"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=radical"/>
-
-</p>
+![Excel](https://img.shields.io/badge/Excel-FF69B4?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
 ---
 
-## 🔥 Streak
+## Ferramentas
 
-<p align="center">
+![Git](https://img.shields.io/badge/Git-FF69B4?style=for-the-badge&logo=git&logoColor=white)
 
-<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=radical"/>
+![GitHub](https://img.shields.io/badge/GitHub-FF69B4?style=for-the-badge&logo=github&logoColor=white)
 
-</p>
+![VS Code](https://img.shields.io/badge/VS_Code-FF69B4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🚀 Projeto em destaque
+# 🚀 Projeto em Destaque
 
-### 🤖 Interview Preparation Agent
+## 🛡️ Detector de Fraudes com Machine Learning
 
-Projeto desenvolvido com:
+Projeto focado na identificação de transações fraudulentas utilizando análise de dados e algoritmos de Machine Learning.
 
-- CrewAI
-- Gemini 2.5 Flash
+### Tecnologias
+
 - Python
-- VS Code
+- Pandas
+- NumPy
+- Jupyter Notebook
 
-Funcionalidades:
+### Funcionalidades
 
-✅ Análise de currículo
+✅ Análise exploratória de dados
 
-✅ Comparação com vaga
+✅ Limpeza e tratamento de dados
 
-✅ Cálculo de aderência
+✅ Balanceamento de classes
 
-✅ Simulação de entrevista
+✅ Treinamento de modelos preditivos
 
-✅ Plano de estudos personalizado
+✅ Detecção automática de fraudes
+
+✅ Avaliação de desempenho com métricas
+
+### Objetivos
+
+📊 Encontrar padrões de comportamento suspeito
+
+📈 Comparar algoritmos de classificação
+
+🤖 Aplicar Machine Learning em problemas reais
+
+🔍 Desenvolver habilidades em Ciência e Engenharia de Dados
 
 ---
 
-## 🎯 Objetivo para 2026
+# 🌸 Conecte-se comigo
 
-- [x] Entrar na área de dados
-- [ ] Conseguir minha primeira vaga como Engenheira de Dados
-- [ ] Certificação Azure
-- [ ] Dominar Airflow
-- [ ] Dominar Databricks
-- [ ] Construir portfólio de Engenharia de Dados
+<p align="center">
+
+<a href="https://www.linkedin.com/in/isadora-rodrigues-serafim/">
+<img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
+<a href="mailto:isaserafim2310@gmail.com">
+<img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+</p>
 
 ---
 
-## 🌸 Conecte-se comigo
+<p align="center">
+💖 Obrigada por visitar meu perfil!
+</p>
 
-<a href="SEU_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-ff69b4?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="mailto:SEU_EMAIL">
-<img src="https://img.shields.io/badge/Email-ff69b4?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</div>
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=120&section=footer"/>
+</p>
